@@ -1,0 +1,45 @@
+# Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Android / Gradle local state
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/local.properties
+.gradle/
+local.properties
+
+# Signing, service credentials, and private config
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.key
+key.properties
+*.key.properties
+google-services.json
+GoogleService-Info.plist
+AuthKey_*.p8
+
+# Export exclusions / generation workspaces
+scripts/
+composition_guides/
+raw_photos/
+assets/compositions/_demo/
+assets/compositions/preview/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
