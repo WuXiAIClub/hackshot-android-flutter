@@ -7,7 +7,7 @@
 
 > **Hackshot / PoseGuide Android Flutter** is the legacy Flutter Android source release of Hackshot: a camera app for composition tracing. It overlays composition guides, pose references, or a user-selected image on the live camera preview so you can line up a shot before taking the photo.
 
-This repository is published for transparency, learning, auditability, reproducible-build checks, and personal non-commercial developer testing. The current native iOS mainline is maintained separately at **[lia4u/hackshot](https://github.com/lia4u/hackshot)**.
+This repository is published for transparency, learning, auditability, reproducible-build checks, and personal non-commercial developer testing. The current native iOS mainline is maintained separately at **[WuXiAIClub/hackshot](https://github.com/WuXiAIClub/hackshot)**.
 
 ---
 
@@ -36,7 +36,7 @@ Not allowed without separate written permission from the maintainers:
 ## Legacy Android status
 
 - This repository preserves the **legacy Flutter Android implementation** (`pose_guide_app`, version `5.0.2+24`).
-- Related repositories: **Native iOS mainline** — [`lia4u/hackshot`](https://github.com/lia4u/hackshot); **Android Flutter legacy** — [`lia4u/hackshot-android-flutter`](https://github.com/lia4u/hackshot-android-flutter).
+- Related repositories: **Native iOS mainline** — [`WuXiAIClub/hackshot`](https://github.com/WuXiAIClub/hackshot); **Android Flutter legacy** — [`WuXiAIClub/hackshot-android-flutter`](https://github.com/WuXiAIClub/hackshot-android-flutter).
 - The Android package is currently `com.poseguide.app` and the launcher label is `PoseGuide`. These are legacy identifiers kept for build reproducibility, not a grant of official branding or distribution rights.
 - Official release signing material is **not included**. Forks or derivative builds must use their own application ID, app name, icons, signing keys, privacy/support URLs, compliance materials, and marketplace metadata before any distribution.
 
@@ -67,7 +67,7 @@ Not allowed without separate written permission from the maintainers:
 
 ```bash
 # 1. Clone this repository or your fork
-git clone https://github.com/lia4u/hackshot-android-flutter.git
+git clone https://github.com/WuXiAIClub/hackshot-android-flutter.git
 cd hackshot-android-flutter
 
 # 2. Fetch Flutter dependencies

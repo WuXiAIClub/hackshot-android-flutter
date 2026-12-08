@@ -21,4 +21,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Notes
 
-- This is a legacy Flutter Android source release. The current mainline app is the native iOS project at https://github.com/lia4u/hackshot.
+- This is a legacy Flutter Android source release. The current mainline app is the native iOS project at https://github.com/WuXiAIClub/hackshot.

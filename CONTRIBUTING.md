@@ -2,7 +2,7 @@
 
 Thanks for taking the time to share feedback.
 
-This project is source-available under PolyForm Noncommercial License 1.0.0 for code and CC BY-NC 4.0 for generated assets. It is not an OSI-standard open source project. This repository is a legacy Flutter Android source release; the current native iOS mainline is https://github.com/lia4u/hackshot.
+This project is source-available under PolyForm Noncommercial License 1.0.0 for code and CC BY-NC 4.0 for generated assets. It is not an OSI-standard open source project. This repository is a legacy Flutter Android source release; the current native iOS mainline is https://github.com/WuXiAIClub/hackshot.
 
 ---
 

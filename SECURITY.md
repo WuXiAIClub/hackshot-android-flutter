@@ -11,7 +11,7 @@ This repository is a legacy Flutter Android source release. Security fixes may b
 | 5.0.x Android Flutter source export | ✅ critical fixes when feasible |
 | older/private-history builds | ❌ |
 
-The current native iOS mainline lives at https://github.com/lia4u/hackshot.
+The current native iOS mainline lives at https://github.com/WuXiAIClub/hackshot.
 
 ## Reporting a vulnerability
 
